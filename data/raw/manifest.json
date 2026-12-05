@@ -1,0 +1,109 @@
+{
+  "retrieved_on": "2026-12-05",
+  "files": {
+    "foph_premiums_2026_romandie.csv": {
+      "publisher": "FOPH / BAG / OFSP",
+      "url": "https://opendata.swiss/de/dataset/praemien-der-obligatorischen-krankenpflegeversicherung",
+      "original_file": "Prämien_CH_2026.xlsx, sheet Export (217,472 rows)",
+      "original_sha256": "0b1985fa912fca1e8891fbe681f8e20c4bd7043f128cbf3ca947f2075094ddc4",
+      "made_by": "scripts/filter_premiums.py",
+      "year": 2026,
+      "units": "CHF per month",
+      "sha256": "c4667b6896326e5a166e29bb495aaad360f10e6ff83dbbdb370fb0dc9ea35515",
+      "rows": 32816,
+      "bytes": 1882289
+    },
+    "foph_premium_regions_2026.xlsx": {
+      "publisher": "FOPH / BAG / OFSP",
+      "url": "https://www.bag.admin.ch (Anhang EDI-Verordnung über die Prämienregionen, Stand 1.1.2026)",
+      "made_by": "copied unchanged",
+      "year": 2026,
+      "sha256": "36381801cbdbc3d1d3f0344efb1ecb8ab96d27198c854b4003491aa132858010",
+      "rows": null,
+      "bytes": 90282
+    },
+    "communes_romandie.csv": {
+      "publisher": "FTA tax-location list 2026 (via github.com/devbrains-com/swisstaxcalculator, data/parsed/2026/locations.json, MIT) + swisstopo boundaries (npm swiss-maps 4.7.0)",
+      "made_by": "scripts/make_communes.py",
+      "year": 2026,
+      "rule": "GE, VD, NE, JU whole; FR districts Broye, Glâne, Gruyère, Sarine, Veveyse (without Jaun); VS districts Conthey, Entremont, Hérens, Martigny, Monthey, Saint-Maurice, Sierre, Sion; BE Jura bernois",
+      "sha256": "93a62caaf2e5a64cd43492d1f76c80f0321434c3529411e9692bc2fce93b4681",
+      "rows": 607,
+      "bytes": 22731
+    },
+    "communes_2026.geojson": {
+      "publisher": "swisstopo swissBOUNDARIES3D via npm package swiss-maps 4.7.0 (year 2026)",
+      "made_by": "scripts/make_communes.py",
+      "year": 2026,
+      "crs": "WGS84 lon/lat, simplified ~30 m",
+      "sha256": "7e71ba8b99f6769f5bb52650b56646c11729e5284f1db98245a5544e3bc4f743",
+      "rows": null,
+      "bytes": 641336
+    },
+    "commune_mergers.csv": {
+      "publisher": "hand-written, one row per merger the FOPH annex does not know yet",
+      "year": 2026,
+      "sha256": "e3f0a2ac5622f8543e835ee752ee58f5b7af73a722eed956dee40038d94be5cb",
+      "rows": 2,
+      "bytes": 331
+    },
+    "fta_tax_locations_2026.csv": {
+      "publisher": "FTA tax-location IDs 2026 (via swisstaxcalculator locations.json, MIT)",
+      "made_by": "one-off export, see data/README.md",
+      "year": 2026,
+      "sha256": "37611c16c7d10e0b7b7c17a5ee8f10d60b0bc16e1d984ce5fef76a42d868c763",
+      "rows": 607,
+      "bytes": 19764
+    },
+    "fta_tax_grid_2026.csv": {
+      "publisher": "FTA / ESTV tax calculator, https://swisstaxcalculator.estv.admin.ch",
+      "endpoint": "API_calculateDetailedTaxes (same request as src/fetch_taxes.py)",
+      "retrieved_on": "2026-12-05",
+      "how": "16,389 calls (11,533 on 5 Dec for the 10,000 steps, 4,856 on 5 Dec for the 5,000 steps below 100,000) sent from the calculator's own web page in a browser (the workspace shell cannot reach admin.ch); 0 failed calls; each batch verified against the browser data by a checksum of all communal taxes and the sums of all 12 numeric columns",
+      "profile": {
+        "relationship": "single",
+        "children": 0,
+        "confession": "none",
+        "age": 30,
+        "income_type": "gross salary",
+        "fortune": 0,
+        "tax_year": 2026
+      },
+      "salary_steps_chf": [
+        20000,
+        25000,
+        30000,
+        35000,
+        40000,
+        45000,
+        50000,
+        55000,
+        60000,
+        65000,
+        70000,
+        75000,
+        80000,
+        85000,
+        90000,
+        95000,
+        100000,
+        110000,
+        120000,
+        130000,
+        140000,
+        150000,
+        160000,
+        170000,
+        180000,
+        190000,
+        200000
+      ],
+      "communes": 607,
+      "year": 2026,
+      "units": "CHF per year",
+      "sha256": "62a205a943c6ea161c720adc682cecbfc86577b9f976e596687d631a0707d57d",
+      "rows": 16389,
+      "bytes": 1514164
+    }
+  }
+}

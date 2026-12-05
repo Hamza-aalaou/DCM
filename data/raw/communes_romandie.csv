@@ -1,0 +1,608 @@
+bfs_nr,name,canton,selection_rule
+431,"Corgémont",BE,district Jura bernois
+432,"Cormoret",BE,district Jura bernois
+433,"Cortébert",BE,district Jura bernois
+434,"Courtelary",BE,district Jura bernois
+435,"La Ferrière",BE,district Jura bernois
+437,"Mont-Tramelan",BE,district Jura bernois
+438,"Orvin",BE,district Jura bernois
+441,"Renan (BE)",BE,district Jura bernois
+442,"Romont (BE)",BE,district Jura bernois
+443,"Saint-Imier",BE,district Jura bernois
+444,"Sonceboz-Sombeval",BE,district Jura bernois
+445,"Sonvilier",BE,district Jura bernois
+446,"Tramelan",BE,district Jura bernois
+448,"Villeret",BE,district Jura bernois
+449,"Sauge",BE,district Jura bernois
+450,"Péry-La Heutte",BE,district Jura bernois
+681,"Belprahon",BE,district Jura bernois
+683,"Champoz",BE,district Jura bernois
+687,"Corcelles (BE)",BE,district Jura bernois
+690,"Court",BE,district Jura bernois
+691,"Crémines",BE,district Jura bernois
+692,"Eschert",BE,district Jura bernois
+694,"Grandval",BE,district Jura bernois
+696,"Loveresse",BE,district Jura bernois
+701,"Perrefitte",BE,district Jura bernois
+703,"Reconvilier",BE,district Jura bernois
+704,"Roches (BE)",BE,district Jura bernois
+706,"Saicourt",BE,district Jura bernois
+707,"Saules (BE)",BE,district Jura bernois
+708,"Schelten",BE,district Jura bernois
+709,"Seehof",BE,district Jura bernois
+711,"Sorvilier",BE,district Jura bernois
+713,"Tavannes",BE,district Jura bernois
+715,"Rebévelier",BE,district Jura bernois
+716,"Petit-Val",BE,district Jura bernois
+717,"Valbirse",BE,district Jura bernois
+723,"La Neuveville",BE,district Jura bernois
+724,"Nods",BE,district Jura bernois
+726,"Plateau de Diesse",BE,district Jura bernois
+2008,"Châtillon (FR)",FR,district Broye
+2011,"Cugy (FR)",FR,district Broye
+2022,"Gletterens",FR,district Broye
+2025,"Lully (FR)",FR,district Broye
+2029,"Montagny (FR)",FR,district Broye
+2035,"Nuvilly",FR,district Broye
+2038,"Prévondavaux",FR,district Broye
+2041,"Saint-Aubin (FR)",FR,district Broye
+2043,"Sévaz",FR,district Broye
+2044,"Surpierre",FR,district Broye
+2045,"Vallon",FR,district Broye
+2050,"Les Montets",FR,district Broye
+2051,"Delley-Portalban",FR,district Broye
+2053,"Belmont-Broye",FR,district Broye
+2054,"Estavayer",FR,district Broye
+2055,"Cheyres-Châbles",FR,district Broye
+2056,"Fétigny-Ménières",FR,district Broye
+2063,"Billens-Hennens",FR,district Glâne
+2067,"Le Châtelard",FR,district Glâne
+2068,"Châtonnaye",FR,district Glâne
+2079,"Grangettes",FR,district Glâne
+2086,"Massonnens",FR,district Glâne
+2087,"Mézières (FR)",FR,district Glâne
+2096,"Romont (FR)",FR,district Glâne
+2097,"Rue",FR,district Glâne
+2099,"Siviriez",FR,district Glâne
+2102,"Ursy",FR,district Glâne
+2113,"Vuisternens-devant-Romont",FR,district Glâne
+2114,"Villorsonnens",FR,district Glâne
+2115,"Torny",FR,district Glâne
+2117,"Villaz",FR,district Glâne
+2121,"Haut-Intyamon",FR,district Gruyère
+2122,"Pont-en-Ogoz",FR,district Gruyère
+2123,"Botterens",FR,district Gruyère
+2124,"Broc",FR,district Gruyère
+2125,"Bulle",FR,district Gruyère
+2128,"Châtel-sur-Montsalvens",FR,district Gruyère
+2129,"Corbières",FR,district Gruyère
+2130,"Crésuz",FR,district Gruyère
+2131,"Echarlens",FR,district Gruyère
+2134,"Grandvillard",FR,district Gruyère
+2135,"Gruyères",FR,district Gruyère
+2137,"Hauteville",FR,district Gruyère
+2140,"Marsens",FR,district Gruyère
+2143,"Morlon",FR,district Gruyère
+2145,"Le Pâquier (FR)",FR,district Gruyère
+2147,"Pont-la-Ville",FR,district Gruyère
+2148,"Riaz",FR,district Gruyère
+2149,"La Roche",FR,district Gruyère
+2152,"Sâles",FR,district Gruyère
+2153,"Sorens",FR,district Gruyère
+2155,"Vaulruz",FR,district Gruyère
+2160,"Vuadens",FR,district Gruyère
+2162,"Bas-Intyamon",FR,district Gruyère
+2163,"Val-de-Charmey",FR,district Gruyère
+2173,"Autigny",FR,district Sarine
+2174,"Avry",FR,district Sarine
+2175,"Belfaux",FR,district Sarine
+2177,"Chénens",FR,district Sarine
+2183,"Corminboeuf",FR,district Sarine
+2186,"Cottens (FR)",FR,district Sarine
+2194,"Ferpicloz",FR,district Sarine
+2196,"Fribourg",FR,district Sarine
+2197,"Givisiez",FR,district Sarine
+2198,"Granges-Paccot",FR,district Sarine
+2206,"Marly",FR,district Sarine
+2208,"Matran",FR,district Sarine
+2211,"Neyruz (FR)",FR,district Sarine
+2216,"Pierrafortscha",FR,district Sarine
+2220,"Le Mouret",FR,district Sarine
+2226,"Treyvaux",FR,district Sarine
+2228,"Villars-sur-Glâne",FR,district Sarine
+2230,"Villarsel-sur-Marly",FR,district Sarine
+2233,"Hauterive (FR)",FR,district Sarine
+2234,"La Brillaz",FR,district Sarine
+2235,"La Sonnaz",FR,district Sarine
+2236,"Gibloux",FR,district Sarine
+2237,"Prez",FR,district Sarine
+2238,"Bois-d'Amont",FR,district Sarine
+2239,"Grolley-Ponthaux",FR,district Sarine
+2321,"Attalens",FR,district Veveyse
+2323,"Bossonnens",FR,district Veveyse
+2325,"Châtel-Saint-Denis",FR,district Veveyse
+2328,"Granges (Veveyse)",FR,district Veveyse
+2333,"Remaufens",FR,district Veveyse
+2335,"Saint-Martin (FR)",FR,district Veveyse
+2336,"Semsales",FR,district Veveyse
+2337,"Le Flon",FR,district Veveyse
+2338,"La Verrerie",FR,district Veveyse
+5401,"Aigle",VD,whole canton VD
+5402,"Bex",VD,whole canton VD
+5403,"Chessel",VD,whole canton VD
+5404,"Corbeyrier",VD,whole canton VD
+5405,"Gryon",VD,whole canton VD
+5406,"Lavey-Morcles",VD,whole canton VD
+5407,"Leysin",VD,whole canton VD
+5408,"Noville",VD,whole canton VD
+5409,"Ollon",VD,whole canton VD
+5410,"Ormont-Dessous",VD,whole canton VD
+5411,"Ormont-Dessus",VD,whole canton VD
+5412,"Rennaz",VD,whole canton VD
+5413,"Roche (VD)",VD,whole canton VD
+5414,"Villeneuve (VD)",VD,whole canton VD
+5415,"Yvorne",VD,whole canton VD
+5422,"Aubonne",VD,whole canton VD
+5423,"Ballens",VD,whole canton VD
+5424,"Berolle",VD,whole canton VD
+5425,"Bière",VD,whole canton VD
+5426,"Bougy-Villars",VD,whole canton VD
+5427,"Féchy",VD,whole canton VD
+5428,"Gimel",VD,whole canton VD
+5429,"Longirod",VD,whole canton VD
+5430,"Marchissy",VD,whole canton VD
+5431,"Mollens (VD)",VD,whole canton VD
+5434,"Saint-George",VD,whole canton VD
+5435,"Saint-Livres",VD,whole canton VD
+5436,"Saint-Oyens",VD,whole canton VD
+5437,"Saubraz",VD,whole canton VD
+5451,"Avenches",VD,whole canton VD
+5456,"Cudrefin",VD,whole canton VD
+5458,"Faoug",VD,whole canton VD
+5464,"Vully-les-Lacs",VD,whole canton VD
+5471,"Bettens",VD,whole canton VD
+5472,"Bournens",VD,whole canton VD
+5473,"Boussens",VD,whole canton VD
+5474,"La Chaux (Cossonay)",VD,whole canton VD
+5475,"Chavannes-le-Veyron",VD,whole canton VD
+5476,"Chevilly",VD,whole canton VD
+5477,"Cossonay",VD,whole canton VD
+5479,"Cuarnens",VD,whole canton VD
+5480,"Daillens",VD,whole canton VD
+5481,"Dizy",VD,whole canton VD
+5482,"Eclépens",VD,whole canton VD
+5483,"Ferreyres",VD,whole canton VD
+5484,"Gollion",VD,whole canton VD
+5485,"Grancy",VD,whole canton VD
+5486,"L'Isle",VD,whole canton VD
+5487,"Lussery-Villars",VD,whole canton VD
+5488,"Mauraz",VD,whole canton VD
+5489,"Mex (VD)",VD,whole canton VD
+5490,"Moiry",VD,whole canton VD
+5491,"Mont-la-Ville",VD,whole canton VD
+5492,"Montricher",VD,whole canton VD
+5493,"Orny",VD,whole canton VD
+5495,"Penthalaz",VD,whole canton VD
+5496,"Penthaz",VD,whole canton VD
+5497,"Pompaples",VD,whole canton VD
+5498,"La Sarraz",VD,whole canton VD
+5499,"Senarclens",VD,whole canton VD
+5501,"Sullens",VD,whole canton VD
+5503,"Vufflens-la-Ville",VD,whole canton VD
+5511,"Assens",VD,whole canton VD
+5512,"Bercher",VD,whole canton VD
+5514,"Bottens",VD,whole canton VD
+5515,"Bretigny-sur-Morrens",VD,whole canton VD
+5516,"Cugy (VD)",VD,whole canton VD
+5518,"Echallens",VD,whole canton VD
+5520,"Essertines-sur-Yverdon",VD,whole canton VD
+5521,"Etagnières",VD,whole canton VD
+5522,"Fey",VD,whole canton VD
+5523,"Froideville",VD,whole canton VD
+5527,"Morrens (VD)",VD,whole canton VD
+5529,"Oulens-sous-Echallens",VD,whole canton VD
+5530,"Pailly",VD,whole canton VD
+5531,"Penthéréaz",VD,whole canton VD
+5533,"Poliez-Pittet",VD,whole canton VD
+5534,"Rueyres",VD,whole canton VD
+5535,"Saint-Barthélemy (VD)",VD,whole canton VD
+5537,"Villars-le-Terroir",VD,whole canton VD
+5539,"Vuarrens",VD,whole canton VD
+5540,"Montilliez",VD,whole canton VD
+5541,"Goumoëns",VD,whole canton VD
+5551,"Bonvillars",VD,whole canton VD
+5552,"Bullet",VD,whole canton VD
+5553,"Champagne",VD,whole canton VD
+5554,"Concise",VD,whole canton VD
+5555,"Corcelles-près-Concise",VD,whole canton VD
+5556,"Fiez",VD,whole canton VD
+5557,"Fontaines-sur-Grandson",VD,whole canton VD
+5559,"Giez",VD,whole canton VD
+5560,"Grandevent",VD,whole canton VD
+5561,"Grandson",VD,whole canton VD
+5562,"Mauborget",VD,whole canton VD
+5563,"Mutrux",VD,whole canton VD
+5564,"Novalles",VD,whole canton VD
+5565,"Onnens (VD)",VD,whole canton VD
+5566,"Provence",VD,whole canton VD
+5568,"Sainte-Croix",VD,whole canton VD
+5571,"Tévenon",VD,whole canton VD
+5581,"Belmont-sur-Lausanne",VD,whole canton VD
+5582,"Cheseaux-sur-Lausanne",VD,whole canton VD
+5583,"Crissier",VD,whole canton VD
+5584,"Epalinges",VD,whole canton VD
+5585,"Jouxtens-Mézery",VD,whole canton VD
+5586,"Lausanne",VD,whole canton VD
+5587,"Le Mont-sur-Lausanne",VD,whole canton VD
+5588,"Paudex",VD,whole canton VD
+5589,"Prilly",VD,whole canton VD
+5590,"Pully",VD,whole canton VD
+5591,"Renens (VD)",VD,whole canton VD
+5592,"Romanel-sur-Lausanne",VD,whole canton VD
+5601,"Chexbres",VD,whole canton VD
+5604,"Forel (Lavaux)",VD,whole canton VD
+5606,"Lutry",VD,whole canton VD
+5607,"Puidoux",VD,whole canton VD
+5609,"Rivaz",VD,whole canton VD
+5610,"Saint-Saphorin (Lavaux)",VD,whole canton VD
+5611,"Savigny",VD,whole canton VD
+5613,"Bourg-en-Lavaux",VD,whole canton VD
+5621,"Aclens",VD,whole canton VD
+5622,"Bremblens",VD,whole canton VD
+5623,"Buchillon",VD,whole canton VD
+5624,"Bussigny",VD,whole canton VD
+5627,"Chavannes-près-Renens",VD,whole canton VD
+5628,"Chigny",VD,whole canton VD
+5629,"Clarmont",VD,whole canton VD
+5631,"Denens",VD,whole canton VD
+5632,"Denges",VD,whole canton VD
+5633,"Echandens",VD,whole canton VD
+5634,"Echichens",VD,whole canton VD
+5635,"Ecublens (VD)",VD,whole canton VD
+5636,"Etoy",VD,whole canton VD
+5637,"Lavigny",VD,whole canton VD
+5638,"Lonay",VD,whole canton VD
+5639,"Lully (VD)",VD,whole canton VD
+5640,"Lussy-sur-Morges",VD,whole canton VD
+5642,"Morges",VD,whole canton VD
+5643,"Préverenges",VD,whole canton VD
+5645,"Romanel-sur-Morges",VD,whole canton VD
+5646,"Saint-Prex",VD,whole canton VD
+5648,"Saint-Sulpice (VD)",VD,whole canton VD
+5649,"Tolochenaz",VD,whole canton VD
+5650,"Vaux-sur-Morges",VD,whole canton VD
+5651,"Villars-Sainte-Croix",VD,whole canton VD
+5652,"Villars-sous-Yens",VD,whole canton VD
+5653,"Vufflens-le-Château",VD,whole canton VD
+5654,"Vullierens",VD,whole canton VD
+5655,"Yens",VD,whole canton VD
+5656,"Hautemorges",VD,whole canton VD
+5661,"Boulens",VD,whole canton VD
+5663,"Bussy-sur-Moudon",VD,whole canton VD
+5665,"Chavannes-sur-Moudon",VD,whole canton VD
+5669,"Curtilles",VD,whole canton VD
+5671,"Dompierre (VD)",VD,whole canton VD
+5673,"Hermenches",VD,whole canton VD
+5674,"Lovatens",VD,whole canton VD
+5675,"Lucens",VD,whole canton VD
+5678,"Moudon",VD,whole canton VD
+5680,"Ogens",VD,whole canton VD
+5683,"Prévonloup",VD,whole canton VD
+5684,"Rossenges",VD,whole canton VD
+5688,"Syens",VD,whole canton VD
+5690,"Villars-le-Comte",VD,whole canton VD
+5692,"Vucherens",VD,whole canton VD
+5693,"Montanaire",VD,whole canton VD
+5701,"Arnex-sur-Nyon",VD,whole canton VD
+5702,"Arzier-Le Muids",VD,whole canton VD
+5703,"Bassins",VD,whole canton VD
+5704,"Begnins",VD,whole canton VD
+5705,"Bogis-Bossey",VD,whole canton VD
+5706,"Borex",VD,whole canton VD
+5707,"Chavannes-de-Bogis",VD,whole canton VD
+5708,"Chavannes-des-Bois",VD,whole canton VD
+5709,"Chéserex",VD,whole canton VD
+5710,"Coinsins",VD,whole canton VD
+5711,"Commugny",VD,whole canton VD
+5712,"Coppet",VD,whole canton VD
+5713,"Crans (VD)",VD,whole canton VD
+5714,"Crassier",VD,whole canton VD
+5715,"Duillier",VD,whole canton VD
+5716,"Eysins",VD,whole canton VD
+5717,"Founex",VD,whole canton VD
+5718,"Genolier",VD,whole canton VD
+5719,"Gingins",VD,whole canton VD
+5720,"Givrins",VD,whole canton VD
+5721,"Gland",VD,whole canton VD
+5722,"Grens",VD,whole canton VD
+5723,"Mies",VD,whole canton VD
+5724,"Nyon",VD,whole canton VD
+5725,"Prangins",VD,whole canton VD
+5726,"La Rippe",VD,whole canton VD
+5727,"Saint-Cergue",VD,whole canton VD
+5728,"Signy-Avenex",VD,whole canton VD
+5729,"Tannay",VD,whole canton VD
+5730,"Trélex",VD,whole canton VD
+5731,"Le Vaud",VD,whole canton VD
+5732,"Vich",VD,whole canton VD
+5741,"L'Abergement",VD,whole canton VD
+5742,"Agiez",VD,whole canton VD
+5743,"Arnex-sur-Orbe",VD,whole canton VD
+5744,"Ballaigues",VD,whole canton VD
+5745,"Baulmes",VD,whole canton VD
+5746,"Bavois",VD,whole canton VD
+5747,"Bofflens",VD,whole canton VD
+5748,"Bretonnières",VD,whole canton VD
+5749,"Chavornay",VD,whole canton VD
+5750,"Les Clées",VD,whole canton VD
+5752,"Croy",VD,whole canton VD
+5754,"Juriens",VD,whole canton VD
+5755,"Lignerolle",VD,whole canton VD
+5756,"Montcherand",VD,whole canton VD
+5757,"Orbe",VD,whole canton VD
+5758,"La Praz",VD,whole canton VD
+5759,"Premier",VD,whole canton VD
+5760,"Rances",VD,whole canton VD
+5761,"Romainmôtier-Envy",VD,whole canton VD
+5762,"Sergey",VD,whole canton VD
+5763,"Valeyres-sous-Rances",VD,whole canton VD
+5764,"Vallorbe",VD,whole canton VD
+5765,"Vaulion",VD,whole canton VD
+5766,"Vuiteboeuf",VD,whole canton VD
+5785,"Corcelles-le-Jorat",VD,whole canton VD
+5790,"Maracon",VD,whole canton VD
+5792,"Montpreveyres",VD,whole canton VD
+5798,"Ropraz",VD,whole canton VD
+5799,"Servion",VD,whole canton VD
+5803,"Vulliens",VD,whole canton VD
+5804,"Jorat-Menthue",VD,whole canton VD
+5805,"Oron",VD,whole canton VD
+5806,"Jorat-Mézières",VD,whole canton VD
+5812,"Champtauroz",VD,whole canton VD
+5813,"Chevroux",VD,whole canton VD
+5816,"Corcelles-près-Payerne",VD,whole canton VD
+5817,"Grandcour",VD,whole canton VD
+5819,"Henniez",VD,whole canton VD
+5821,"Missy",VD,whole canton VD
+5822,"Payerne",VD,whole canton VD
+5827,"Trey",VD,whole canton VD
+5828,"Treytorrens (Payerne)",VD,whole canton VD
+5830,"Villarzel",VD,whole canton VD
+5831,"Valbroye",VD,whole canton VD
+5841,"Château-d'Oex",VD,whole canton VD
+5842,"Rossinière",VD,whole canton VD
+5843,"Rougemont",VD,whole canton VD
+5851,"Allaman",VD,whole canton VD
+5852,"Bursinel",VD,whole canton VD
+5853,"Bursins",VD,whole canton VD
+5854,"Burtigny",VD,whole canton VD
+5855,"Dully",VD,whole canton VD
+5856,"Essertines-sur-Rolle",VD,whole canton VD
+5857,"Gilly",VD,whole canton VD
+5858,"Luins",VD,whole canton VD
+5859,"Mont-sur-Rolle",VD,whole canton VD
+5860,"Perroy",VD,whole canton VD
+5861,"Rolle",VD,whole canton VD
+5862,"Tartegnin",VD,whole canton VD
+5863,"Vinzel",VD,whole canton VD
+5871,"L'Abbaye",VD,whole canton VD
+5872,"Le Chenit",VD,whole canton VD
+5873,"Le Lieu",VD,whole canton VD
+5882,"Chardonne",VD,whole canton VD
+5883,"Corseaux",VD,whole canton VD
+5884,"Corsier-sur-Vevey",VD,whole canton VD
+5885,"Jongny",VD,whole canton VD
+5886,"Montreux",VD,whole canton VD
+5889,"La Tour-de-Peilz",VD,whole canton VD
+5890,"Vevey",VD,whole canton VD
+5891,"Veytaux",VD,whole canton VD
+5892,"Blonay - Saint-Légier",VD,whole canton VD
+5902,"Belmont-sur-Yverdon",VD,whole canton VD
+5903,"Bioley-Magnoux",VD,whole canton VD
+5904,"Chamblon",VD,whole canton VD
+5905,"Champvent",VD,whole canton VD
+5907,"Chavannes-le-Chêne",VD,whole canton VD
+5908,"Chêne-Pâquier",VD,whole canton VD
+5909,"Cheseaux-Noréaz",VD,whole canton VD
+5910,"Cronay",VD,whole canton VD
+5911,"Cuarny",VD,whole canton VD
+5912,"Démoret",VD,whole canton VD
+5913,"Donneloye",VD,whole canton VD
+5914,"Ependes (VD)",VD,whole canton VD
+5919,"Mathod",VD,whole canton VD
+5921,"Molondin",VD,whole canton VD
+5922,"Montagny-près-Yverdon",VD,whole canton VD
+5923,"Oppens",VD,whole canton VD
+5924,"Orges",VD,whole canton VD
+5925,"Orzens",VD,whole canton VD
+5926,"Pomy",VD,whole canton VD
+5928,"Rovray",VD,whole canton VD
+5929,"Suchy",VD,whole canton VD
+5930,"Suscévaz",VD,whole canton VD
+5931,"Treycovagnes",VD,whole canton VD
+5932,"Ursins",VD,whole canton VD
+5933,"Valeyres-sous-Montagny",VD,whole canton VD
+5934,"Valeyres-sous-Ursins",VD,whole canton VD
+5935,"Villars-Epeney",VD,whole canton VD
+5937,"Vugelles-La Mothe",VD,whole canton VD
+5938,"Yverdon-les-Bains",VD,whole canton VD
+5939,"Yvonand",VD,whole canton VD
+6021,"Ardon",VS,district Conthey
+6022,"Chamoson",VS,district Conthey
+6023,"Conthey",VS,district Conthey
+6024,"Nendaz",VS,district Conthey
+6025,"Vétroz",VS,district Conthey
+6032,"Bourg-Saint-Pierre",VS,district Entremont
+6033,"Liddes",VS,district Entremont
+6034,"Orsières",VS,district Entremont
+6035,"Sembrancher",VS,district Entremont
+6037,"Val de Bagnes",VS,district Entremont
+6082,"Ayent",VS,district Hérens
+6083,"Evolène",VS,district Hérens
+6084,"Hérémence",VS,district Hérens
+6087,"Saint-Martin (VS)",VS,district Hérens
+6089,"Vex",VS,district Hérens
+6090,"Mont-Noble",VS,district Hérens
+6131,"Bovernier",VS,district Martigny
+6133,"Fully",VS,district Martigny
+6134,"Isérables",VS,district Martigny
+6135,"Leytron",VS,district Martigny
+6136,"Martigny",VS,district Martigny
+6137,"Martigny-Combe",VS,district Martigny
+6139,"Riddes",VS,district Martigny
+6140,"Saillon",VS,district Martigny
+6141,"Saxon",VS,district Martigny
+6142,"Trient",VS,district Martigny
+6151,"Champéry",VS,district Monthey
+6152,"Collombey-Muraz",VS,district Monthey
+6153,"Monthey",VS,district Monthey
+6154,"Port-Valais",VS,district Monthey
+6155,"Saint-Gingolph",VS,district Monthey
+6156,"Troistorrents",VS,district Monthey
+6157,"Val-d'Illiez",VS,district Monthey
+6158,"Vionnaz",VS,district Monthey
+6159,"Vouvry",VS,district Monthey
+6211,"Collonges",VS,district Saint-Maurice
+6212,"Dorénaz",VS,district Saint-Maurice
+6213,"Evionnaz",VS,district Saint-Maurice
+6214,"Finhaut",VS,district Saint-Maurice
+6215,"Massongex",VS,district Saint-Maurice
+6217,"Saint-Maurice",VS,district Saint-Maurice
+6218,"Salvan",VS,district Saint-Maurice
+6219,"Vernayaz",VS,district Saint-Maurice
+6220,"Vérossaz",VS,district Saint-Maurice
+6232,"Chalais",VS,district Sierre
+6235,"Chippis",VS,district Sierre
+6238,"Grône",VS,district Sierre
+6239,"Icogne",VS,district Sierre
+6240,"Lens",VS,district Sierre
+6246,"Saint-Léonard",VS,district Sierre
+6248,"Sierre",VS,district Sierre
+6252,"Anniviers",VS,district Sierre
+6253,"Crans-Montana",VS,district Sierre
+6254,"Noble-Contrée",VS,district Sierre
+6261,"Arbaz",VS,district Sion
+6263,"Grimisuat",VS,district Sion
+6265,"Savièse",VS,district Sion
+6266,"Sion",VS,district Sion
+6267,"Veysonnaz",VS,district Sion
+6404,"Boudry",NE,whole canton NE
+6408,"Cortaillod",NE,whole canton NE
+6413,"Rochefort",NE,whole canton NE
+6416,"Milvignes",NE,whole canton NE
+6417,"La Grande Béroche",NE,whole canton NE
+6421,"La Chaux-de-Fonds",NE,whole canton NE
+6422,"Les Planchettes",NE,whole canton NE
+6423,"La Sagne",NE,whole canton NE
+6432,"La Brévine",NE,whole canton NE
+6433,"Brot-Plamboz",NE,whole canton NE
+6434,"Le Cerneux-Péquignot",NE,whole canton NE
+6435,"La Chaux-du-Milieu",NE,whole canton NE
+6436,"Le Locle",NE,whole canton NE
+6437,"Les Ponts-de-Martel",NE,whole canton NE
+6451,"Cornaux",NE,whole canton NE
+6452,"Cressier (NE)",NE,whole canton NE
+6455,"Le Landeron",NE,whole canton NE
+6456,"Lignières",NE,whole canton NE
+6458,"Neuchâtel",NE,whole canton NE
+6487,"Val-de-Ruz",NE,whole canton NE
+6504,"La Côte-aux-Fées",NE,whole canton NE
+6511,"Les Verrières",NE,whole canton NE
+6512,"Val-de-Travers",NE,whole canton NE
+6513,"Laténa",NE,whole canton NE
+6601,"Aire-la-Ville",GE,whole canton GE
+6602,"Anières",GE,whole canton GE
+6603,"Avully",GE,whole canton GE
+6604,"Avusy",GE,whole canton GE
+6605,"Bardonnex",GE,whole canton GE
+6606,"Bellevue",GE,whole canton GE
+6607,"Bernex",GE,whole canton GE
+6608,"Carouge (GE)",GE,whole canton GE
+6609,"Cartigny",GE,whole canton GE
+6610,"Céligny",GE,whole canton GE
+6611,"Chancy",GE,whole canton GE
+6612,"Chêne-Bougeries",GE,whole canton GE
+6613,"Chêne-Bourg",GE,whole canton GE
+6614,"Choulex",GE,whole canton GE
+6615,"Collex-Bossy",GE,whole canton GE
+6616,"Collonge-Bellerive",GE,whole canton GE
+6617,"Cologny",GE,whole canton GE
+6618,"Confignon",GE,whole canton GE
+6619,"Corsier (GE)",GE,whole canton GE
+6620,"Dardagny",GE,whole canton GE
+6621,"Genève",GE,whole canton GE
+6622,"Genthod",GE,whole canton GE
+6623,"Le Grand-Saconnex",GE,whole canton GE
+6624,"Gy",GE,whole canton GE
+6625,"Hermance",GE,whole canton GE
+6626,"Jussy",GE,whole canton GE
+6627,"Laconnex",GE,whole canton GE
+6628,"Lancy",GE,whole canton GE
+6629,"Meinier",GE,whole canton GE
+6630,"Meyrin",GE,whole canton GE
+6631,"Onex",GE,whole canton GE
+6632,"Perly-Certoux",GE,whole canton GE
+6633,"Plan-les-Ouates",GE,whole canton GE
+6634,"Pregny-Chambésy",GE,whole canton GE
+6635,"Presinge",GE,whole canton GE
+6636,"Puplinge",GE,whole canton GE
+6637,"Russin",GE,whole canton GE
+6638,"Satigny",GE,whole canton GE
+6639,"Soral",GE,whole canton GE
+6640,"Thônex",GE,whole canton GE
+6641,"Troinex",GE,whole canton GE
+6642,"Vandoeuvres",GE,whole canton GE
+6643,"Vernier",GE,whole canton GE
+6644,"Versoix",GE,whole canton GE
+6645,"Veyrier",GE,whole canton GE
+6702,"Boécourt",JU,whole canton JU
+6703,"Bourrignon",JU,whole canton JU
+6704,"Châtillon (JU)",JU,whole canton JU
+6706,"Courchapoix",JU,whole canton JU
+6708,"Courrendlin",JU,whole canton JU
+6709,"Courroux",JU,whole canton JU
+6710,"Courtételle",JU,whole canton JU
+6711,"Delémont",JU,whole canton JU
+6712,"Develier",JU,whole canton JU
+6713,"Ederswiler",JU,whole canton JU
+6715,"Mervelier",JU,whole canton JU
+6716,"Mettembert",JU,whole canton JU
+6718,"Movelier",JU,whole canton JU
+6719,"Pleigne",JU,whole canton JU
+6721,"Rossemaison",JU,whole canton JU
+6722,"Saulcy",JU,whole canton JU
+6724,"Soyhières",JU,whole canton JU
+6729,"Haute-Sorne",JU,whole canton JU
+6730,"Val Terbi",JU,whole canton JU
+6741,"Le Bémont (JU)",JU,whole canton JU
+6742,"Les Bois",JU,whole canton JU
+6743,"Les Breuleux",JU,whole canton JU
+6745,"Les Enfers",JU,whole canton JU
+6748,"Les Genevez (JU)",JU,whole canton JU
+6750,"Lajoux (JU)",JU,whole canton JU
+6751,"Montfaucon",JU,whole canton JU
+6753,"Muriaux",JU,whole canton JU
+6754,"Le Noirmont",JU,whole canton JU
+6757,"Saignelégier",JU,whole canton JU
+6758,"Saint-Brais",JU,whole canton JU
+6759,"Soubey",JU,whole canton JU
+6771,"Alle",JU,whole canton JU
+6774,"Boncourt",JU,whole canton JU
+6778,"Bure",JU,whole canton JU
+6781,"Coeuve",JU,whole canton JU
+6782,"Cornol",JU,whole canton JU
+6783,"Courchavon",JU,whole canton JU
+6784,"Courgenay",JU,whole canton JU
+6785,"Courtedoux",JU,whole canton JU
+6789,"Fahy",JU,whole canton JU
+6790,"Fontenais",JU,whole canton JU
+6792,"Grandfontaine",JU,whole canton JU
+6800,"Porrentruy",JU,whole canton JU
+6806,"Vendlincourt",JU,whole canton JU
+6807,"Basse-Allaine",JU,whole canton JU
+6808,"Clos du Doubs",JU,whole canton JU
+6809,"Haute-Ajoie",JU,whole canton JU
+6810,"La Baroche",JU,whole canton JU
+6811,"Damphreux-Lugnez",JU,whole canton JU
+6812,"Basse-Vendline",JU,whole canton JU
+6831,"Moutier",JU,whole canton JU

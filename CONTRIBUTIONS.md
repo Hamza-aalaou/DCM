@@ -1,0 +1,32 @@
+# Contributions
+
+Every member should be able to explain the whole path from the raw files to the app. This file records who built and who reviewed each part. Fill in the open rows as the work is merged.
+
+## Work done
+
+| Date | Who | What | Reviewed by |
+|---|---|---|---|
+| 3 Dec 2026 | Mahdere | Project plan (data sources, calculation model, repository structure, validation plan, task split); FOPH premium files and commune-merger handling from the ML project | _to fill_ |
+| 5 Dec 2026 | Hamza (with AI assistance, see `AI_USAGE.md`) | `sql/schema.sql`, `sql/queries.sql`, `src/build_db.py` with data checks, `src/income.py`, `src/db.py`, test suite (`tests/`) | _Mahdere, to do_ |
+| 5 Dec 2026 | Hamza (with AI assistance) | Data snapshots in `data/raw/`: commune list and rule (`scripts/make_communes.py`), filtered premiums (`scripts/filter_premiums.py`), merger table, map boundaries, `data/README.md`, manifest | _Rafael, to do_ |
+| 5 Dec 2026 | Hamza (with AI assistance) | FTA tax grid 2026 (607 communes × 27 salaries), `src/fetch_taxes.py`, 20 validation profiles; grid made denser after the first validation | _Rafael, to do_ |
+| 5 Dec 2026 | Hamza (with AI assistance) | First full version of `app/streamlit_app.py` (map, ranking, breakdown, comparison), `README.md`, `PROJECT.md` | _Mattia, to do_ |
+| | Rafael | _to fill_ | |
+| | Mattia | _to fill_ | |
+
+## Reviews
+
+For each pull request: number, title, author, reviewer, date merged.
+
+| PR | Title | Author | Reviewer | Merged |
+|---|---|---|---|---|
+| | | | | |
+
+## Fresh-clone test
+
+A member who did not write the pipeline clones the repository on their own computer and follows only the README quick start.
+
+| Date | Who | Computer / OS | Python | Result | Problems found |
+|---|---|---|---|---|---|
+| 5 Dec 2026 | Automated check in a clean Linux environment (not a team member) | Linux | 3.13 | build 607 communes, 100 tests passed, app loads | none |
+| | _team member, to do before 10 Dec_ | | | | |

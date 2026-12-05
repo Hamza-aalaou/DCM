@@ -1,0 +1,21 @@
+profile_id,bfs_nr,commune,canton,gross_chf,official_tax_total,screenshot,entered_by,entered_on
+P01,5586,Lausanne,VD,42500,2276,,"FTA API_calculateDetailedTaxes (same profile), fetched in browser",2026-12-05
+P02,5586,Lausanne,VD,67500,9243,,"FTA API_calculateDetailedTaxes (same profile), fetched in browser",2026-12-05
+P03,5586,Lausanne,VD,118300,22188,,"FTA API_calculateDetailedTaxes (same profile), fetched in browser",2026-12-05
+P04,5724,Nyon,VD,53800,4804,,"FTA API_calculateDetailedTaxes (same profile), fetched in browser",2026-12-05
+P05,5642,Morges,VD,88700,13329,,"FTA API_calculateDetailedTaxes (same profile), fetched in browser",2026-12-05
+P06,5890,Vevey,VD,46200,3037,,"FTA API_calculateDetailedTaxes (same profile), fetched in browser",2026-12-05
+P07,5886,Montreux,VD,74900,10311,,"FTA API_calculateDetailedTaxes (same profile), fetched in browser",2026-12-05
+P08,5938,Yverdon-les-Bains,VD,61400,7506,,"FTA API_calculateDetailedTaxes (same profile), fetched in browser",2026-12-05
+P09,5591,Renens (VD),VD,97600,16251,,"FTA API_calculateDetailedTaxes (same profile), fetched in browser",2026-12-05
+P10,5590,Pully,VD,143500,28070,,"FTA API_calculateDetailedTaxes (same profile), fetched in browser",2026-12-05
+P11,5401,Aigle,VD,57300,5934,,"FTA API_calculateDetailedTaxes (same profile), fetched in browser",2026-12-05
+P12,6621,Genève,GE,44900,2957,,"FTA API_calculateDetailedTaxes (same profile), fetched in browser",2026-12-05
+P13,6621,Genève,GE,72500,8902,,"FTA API_calculateDetailedTaxes (same profile), fetched in browser",2026-12-05
+P14,6621,Genève,GE,126800,23358,,"FTA API_calculateDetailedTaxes (same profile), fetched in browser",2026-12-05
+P15,6608,Carouge (GE),GE,58600,5549,,"FTA API_calculateDetailedTaxes (same profile), fetched in browser",2026-12-05
+P16,6643,Vernier,GE,83100,11656,,"FTA API_calculateDetailedTaxes (same profile), fetched in browser",2026-12-05
+P17,6628,Lancy,GE,49700,3859,,"FTA API_calculateDetailedTaxes (same profile), fetched in browser",2026-12-05
+P18,6630,Meyrin,GE,104200,16676,,"FTA API_calculateDetailedTaxes (same profile), fetched in browser",2026-12-05
+P19,6617,Cologny,GE,137400,23944,,"FTA API_calculateDetailedTaxes (same profile), fetched in browser",2026-12-05
+P20,6644,Versoix,GE,65300,7225,,"FTA API_calculateDetailedTaxes (same profile), fetched in browser",2026-12-05
