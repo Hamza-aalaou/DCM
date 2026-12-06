@@ -25,6 +25,16 @@ monthly disposable income = (gross salary − social contributions − income ta
 
 With the same salary and the same rent, the choice of commune is worth up to **CHF 6,660 a year**.
 
+### Project origin
+
+This project starts from our group project for the course *Machine Learning for Business Analytics* (MLBA, group I), which classified Swiss communes by health insurance premium region. From it we reused:
+
+- the FOPH premium file for 2026 and the annex of premium regions (public data, re-downloadable; see `data/README.md`);
+- the idea of handling commune mergers with the FOPH "Mutationen" sheet;
+- the starting question: how much do health insurance costs differ between places in Switzerland?
+
+Everything else was built for this course: the FTA tax grid, the commune list and map, the SQLite database and its checks, the calculation (`src/income.py`), the tests, the app and the documentation. The MLBA project contained no tax data, database or app. How AI was used for this part is documented in [`AI_USAGE.md`](AI_USAGE.md).
+
 ---
 
 ## Quick start

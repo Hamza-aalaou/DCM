@@ -6,6 +6,7 @@ Every member should be able to explain the whole path from the raw files to the 
 
 | Date | Who | What | Reviewed by |
 |---|---|---|---|
+| before Dec 2026 | MLBA group I (course *Machine Learning for Business Analytics*) | Starting point of this project: FOPH premium files 2026, premium-region annex, merger handling (see "Project origin" in `README.md`) | n/a (earlier course) |
 | 3 Dec 2026 | Mahdere | Project plan (data sources, calculation model, repository structure, validation plan, task split); FOPH premium files and commune-merger handling from the ML project | _to fill_ |
 | 5 Dec 2026 | Hamza (with AI assistance, see `AI_USAGE.md`) | `sql/schema.sql`, `sql/queries.sql`, `src/build_db.py` with data checks, `src/income.py`, `src/db.py`, test suite (`tests/`) | _Mahdere, to do_ |
 | 5 Dec 2026 | Hamza (with AI assistance) | Data snapshots in `data/raw/`: commune list and rule (`scripts/make_communes.py`), filtered premiums (`scripts/filter_premiums.py`), merger table, map boundaries, `data/README.md`, manifest | _Rafael, to do_ |
