@@ -46,7 +46,7 @@ Python 3.13 (3.11 or newer should work). From the repository root:
 | 1. Environment | `python -m venv .venv` then `source .venv/bin/activate` (Windows: `.venv\Scripts\activate`) | a `(.venv)` prompt |
 | 2. Packages | `pip install -r requirements.txt` | pandas, openpyxl, streamlit, plotly, pytest installed |
 | 3. Database | `python src/build_db.py` | `communes 607 rows`, `premiums 32816 rows`, `tax_grid 16389 rows` |
-| 4. Checks | `pytest` | `100 passed` |
+| 4. Checks | `pytest` | `100 passed` (on Windows, see Raw data integrity if the hash test fails) |
 | 5. App | `streamlit run app/streamlit_app.py` | the app opens at http://localhost:8501 |
 
 The app needs internet only for the background map tiles. Everything else is read from `data/processed/income.db`, which step 3 rebuilds from the committed files in `data/raw/`.
@@ -107,6 +107,17 @@ The FTA publishes no commune tax tables after 2018, only its online calculator. 
 | `test_data.py` | The real database: every commune has premiums and a full tax grid, tax never falls with salary, every raw file still has the hash recorded in the manifest. **Our federal tax and social contributions match the FTA's at all 27 salaries** | The FTA snapshot (independent of our code) |
 | `test_validation.py` | 20 profiles at salaries *between* grid steps against the official calculator | Separate FTA calls, `tests/fixtures/fta_validation_profiles.csv` |
 | `test_fetch_taxes.py` | The fetch script's request and parsing, offline | A recorded official answer |
+
+### Raw data integrity
+
+`test_data.py` compares each file in `data/raw/` with the SHA-256 hash in `manifest.json`.
+`.gitattributes` marks `data/raw/**` as `-text`, so Git never converts line endings.
+Without this rule, a clone on Windows turned LF into CRLF and the hash check failed
+although the content was unchanged. If you cloned before the rule was added, refresh
+the raw files once (PowerShell):
+
+    git ls-files data/raw | ForEach-Object { Remove-Item $_ }
+    git checkout -- data/raw
 
 ### Validation against the official calculator
 

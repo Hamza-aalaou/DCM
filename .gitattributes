@@ -1,0 +1,4 @@
+data/raw/** -text
+
+#everything that is in data/raw is kept as original. 
+#done with claude 
