@@ -37,7 +37,6 @@ st.set_page_config(page_title="Disposable income in Romandie", layout="wide")
 # Data (cached: read once per session)
 # ---------------------------------------------------------------------------
 
-@st.cache_resource
 def connection():
     return db.connect()
 
