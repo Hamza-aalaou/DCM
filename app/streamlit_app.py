@@ -155,7 +155,7 @@ tab_map, tab_table, tab_detail, tab_compare = st.tabs(
 with tab_map:
     fig = px.choropleth_map(
         df, geojson=geojson(), locations="bfs_nr", featureidkey="properties.bfs_nr",
-        color="disposable", color_continuous_scale="Viridis",
+        color="disposable", color_continuous_scale="RdYlGn",
         hover_name="name",
         hover_data={"bfs_nr": False, "canton": True, "disposable": ":,.0f",
                     "tax": ":,.0f", "premium": ":,.0f"},
