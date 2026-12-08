@@ -99,7 +99,7 @@ The FTA publishes no commune tax tables after 2018, only its online calculator. 
 
 ## Verification
 
-`pytest` runs 104 tests in five files:
+`pytest` runs 104 tests in six files:
 
 | File | What is checked | Where the expected value comes from |
 |---|---|---|

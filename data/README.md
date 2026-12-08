@@ -15,7 +15,7 @@ python src/build_db.py          # writes data/processed/income.db
 | `foph_premiums_2026_romandie.csv` | FOPH (BAG/OFSP), approved LAMal premiums, opendata.swiss | 2026 | CHF per month | `scripts/filter_premiums.py` from `Prämien_CH_2026.xlsx` (217,472 rows → 32,816: cantons GE VD NE JU FR VS BE, ages 19-25 and 26+). The full file (16 MB) is not committed. |
 | `foph_premium_regions_2026.xlsx` | FOPH annex of the DFI ordinance on premium regions, state 1 Jan 2026 | 2026 | – | Copied unchanged |
 | `communes_romandie.csv` | FTA tax-location list 2026, swisstopo boundaries | 2026 | – | `scripts/make_communes.py` (607 communes, rule below) |
-| `communes_2026.geojson` | swisstopo swissBOUNDARIES3D, via the npm package `swiss-maps` 4.7.0 | 2026 | WGS84 | `scripts/make_communes.py` (simplified to about 30 m) |
+| `communes_2026.geojson` | swisstopo swissBOUNDARIES3D, via the npm package `swiss-maps` 4.7.0 | 2026 | LV95 metres (EPSG:2056); converted to WGS84 when the app loads (`src/geo.py`) | `scripts/make_communes.py` (simplified to about 30 m) |
 | `commune_mergers.csv` | Hand-written | 2026 | – | One row per merger the FOPH annex does not know yet |
 | `fta_tax_locations_2026.csv` | FTA tax-location IDs (needed to call the calculator) | 2026 | – | Export of the FTA location list |
 | `fta_tax_grid_2026.csv` | FTA tax calculator, swisstaxcalculator.estv.admin.ch | 2026 | CHF per year | 16,389 calls to `API_calculateDetailedTaxes` on 5 Dec 2026 (same request as `src/fetch_taxes.py`), see below |
