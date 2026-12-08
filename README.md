@@ -46,7 +46,7 @@ Python 3.13 (3.11 or newer should work). From the repository root:
 | 1. Environment | `python -m venv .venv` then `source .venv/bin/activate` (Windows: `.venv\Scripts\activate`) | a `(.venv)` prompt |
 | 2. Packages | `pip install -r requirements.txt` | pandas, openpyxl, streamlit, plotly, pytest installed |
 | 3. Database | `python src/build_db.py` | `communes 607 rows`, `premiums 32816 rows`, `tax_grid 16389 rows` |
-| 4. Checks | `pytest` | `100 passed` (on Windows, see Raw data integrity if the hash test fails) |
+| 4. Checks | `pytest` | `104 passed` (on Windows, see Raw data integrity if the hash test fails) |
 | 5. App | `streamlit run app/streamlit_app.py` | the app opens at http://localhost:8501 |
 
 The app needs internet only for the background map tiles. Everything else is read from `data/processed/income.db`, which step 3 rebuilds from the committed files in `data/raw/`.
@@ -73,8 +73,9 @@ data/raw/  (committed snapshots, never edited by hand)          src/build_db.py 
 | Database | `sql/schema.sql`, `src/build_db.py` | Builds `income.db`; refuses to build on a duplicated BFS number, a commune without premium region or tax data, a tax that falls when salary rises, etc. |
 | Calculation | `src/income.py` | `social_contributions`, `income_tax` (interpolation in the commune's tax grid), `premium`, `disposable_income`, plus `federal_income_tax` as an independent check |
 | Queries | `sql/queries.sql`, `src/db.py` | Named queries; `rank_communes()` returns the table the app shows |
+| Map | `src/geo.py` | Converts the commune boundaries from Swiss LV95 coordinates to longitude/latitude for the map (swisstopo approximate formulas) |
 | App | `app/streamlit_app.py` | Inputs in the sidebar; map, ranking (downloadable), one commune in detail, comparison of 2-3 communes |
-| Tests | `tests/` | 100 tests, see below |
+| Tests | `tests/` | 104 tests, see below |
 
 Every join uses the **BFS commune number**, never the name.
 
@@ -98,7 +99,7 @@ The FTA publishes no commune tax tables after 2018, only its online calculator. 
 
 ## Verification
 
-`pytest` runs 100 tests in five files:
+`pytest` runs 104 tests in five files:
 
 | File | What is checked | Where the expected value comes from |
 |---|---|---|
@@ -107,6 +108,7 @@ The FTA publishes no commune tax tables after 2018, only its online calculator. 
 | `test_data.py` | The real database: every commune has premiums and a full tax grid, tax never falls with salary, every raw file still has the hash recorded in the manifest. **Our federal tax and social contributions match the FTA's at all 27 salaries** | The FTA snapshot (independent of our code) |
 | `test_validation.py` | 20 profiles at salaries *between* grid steps against the official calculator | Separate FTA calls, `tests/fixtures/fta_validation_profiles.csv` |
 | `test_fetch_taxes.py` | The fetch script's request and parsing, offline | A recorded official answer |
+| `test_geo.py` | LV95 → WGS84 conversion of a point and of a whole GeoJSON; unknown geometry types are refused | A worked example published by swisstopo; Lausanne must land in Lausanne |
 
 ### Raw data integrity
 
