@@ -22,7 +22,7 @@ import streamlit as st
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from src import db, income  # noqa: E402
+from src import db, geo, income  # noqa: E402
 
 GEOJSON = ROOT / "data" / "raw" / "communes_2026.geojson"
 AGE_CLASSES = {"26 and older": "AKL-ERW", "19 to 25": "AKL-JUG"}
@@ -59,7 +59,8 @@ def meta() -> dict[str, str]:
 
 @st.cache_data
 def geojson() -> dict:
-    return json.loads(GEOJSON.read_text(encoding="utf-8"))
+    raw = json.loads(GEOJSON.read_text(encoding="utf-8"))
+    return geo.geojson_lv95_to_wgs84(raw)
 
 
 @st.cache_data
