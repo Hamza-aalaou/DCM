@@ -41,6 +41,7 @@ def test_social_contributions_above_ceilings():
     assert s.ac == pytest.approx(1_630.20)           # 148,200 x 1.1 %
     assert s.lpp == pytest.approx(6_073.90)          # (200,000 - 26,460) x 3.5 %, no cap (as FTA)
     assert s.nbu == pytest.approx(592.80)            # 148,200 x 0.4 %
+    assert s.total == pytest.approx(18_896.90)       # 10,600 + 1,630.20 + 6,073.90 + 592.80
 
 
 def test_lpp_legal_cap_option():
