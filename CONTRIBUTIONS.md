@@ -13,6 +13,7 @@ Every member should be able to explain the whole path from the raw files to the 
 | 5 Dec 2026 | Hamza (with AI assistance) | FTA tax grid 2026 (607 communes × 27 salaries), `src/fetch_taxes.py`, 20 validation profiles; grid made denser after the first validation | _Rafael, to do_ |
 | 5 Dec 2026 | Hamza (with AI assistance) | First full version of `app/streamlit_app.py` (map, ranking, breakdown, comparison), `README.md`, `PROJECT.md` | _Mattia, to do_ |
 | 7-8 Dec 2026 | Rafael (with AI assistance, see `AI_USAGE.md`) | Fresh-clone test on Windows; `.gitattributes` for byte-identical raw files; fix of the Streamlit thread crash; README section "Raw data integrity"; map fix (LV95 → WGS84) and red-to-green colour scale | Madhere|
+| 8 Dec 2026 | Rafael | First end-to-end run of `src/fetch_taxes.py` against the live FTA calculator, in a throw-away clone with the grid removed: `--bfs 5586` fetched 27 rows for Lausanne, all 27 identical to the committed `fta_tax_grid_2026.csv` | Madhere |
 
 
 ## Reviews
