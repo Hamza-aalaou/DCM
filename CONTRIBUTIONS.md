@@ -12,7 +12,7 @@ Every member should be able to explain the whole path from the raw files to the 
 | 5 Dec 2026 | Hamza (with AI assistance) | Data snapshots in `data/raw/`: commune list and rule (`scripts/make_communes.py`), filtered premiums (`scripts/filter_premiums.py`), merger table, map boundaries, `data/README.md`, manifest | _Rafael, to do_ |
 | 5 Dec 2026 | Hamza (with AI assistance) | FTA tax grid 2026 (607 communes × 27 salaries), `src/fetch_taxes.py`, 20 validation profiles; grid made denser after the first validation | _Rafael, to do_ |
 | 5 Dec 2026 | Hamza (with AI assistance) | First full version of `app/streamlit_app.py` (map, ranking, breakdown, comparison), `README.md`, `PROJECT.md` | _Mattia, to do_ |
-| | Rafael | _to fill_ | |
+| 7 Dec 2026 | <Prénom> (with AI assistance, see `AI_USAGE.md`) | Fresh-clone test on Windows; `.gitattributes` for byte-identical raw files; fix of the Streamlit thread crash; README section "Raw data integrity" | Madhere|
 | | Mattia | _to fill_ | |
 
 ## Reviews
@@ -29,5 +29,5 @@ A member who did not write the pipeline clones the repository on their own compu
 
 | Date | Who | Computer / OS | Python | Result | Problems found |
 |---|---|---|---|---|---|
-| 5 Dec 2026 | Automated check in a clean Linux environment (not a team member) | Linux | 3.13 | build 607 communes, 100 tests passed, app loads | none |
-| | _team member, to do before 10 Dec_ | | | | |
+| 5 Dec 2026 | Automated check in a clean Linux environment (not a team member) | Linux | 3.13 | build 607 communes, 100 tests passed, app loads | did not catch the two problems above: Linux has no line-ending conversion, and the app was only loaded, never used with changed inputs |
+| 7 Dec 2026 | Rafael | Windows 11 | 3.13.14 | after two fixes: 100 tests passed, app works when inputs change | (1) Git converted `data/raw/*` from LF to CRLF on checkout, so `test_raw_files_match_manifest` failed although the content was unchanged; fixed with `.gitattributes` (`data/raw/** -text`), manifest left untouched. (2) The app crashed on every input change (`sqlite3.ProgrammingError`: SQLite connection shared across Streamlit threads); fixed by removing `@st.cache_resource` from `connection()` |
